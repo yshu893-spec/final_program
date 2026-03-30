@@ -1,0 +1,54 @@
+{
+  "method": "colr_genre",
+  "config": {
+    "data_root": "data/ml-100k",
+    "embedding_dim": 16,
+    "rank": 4,
+    "rounds": 2,
+    "clients_per_round": 10,
+    "local_epochs": 1,
+    "lr": 0.01,
+    "top_k": 10,
+    "num_eval_negatives": 99,
+    "seed": 2026,
+    "output_dir": "outputs_smoke",
+    "methods": null
+  },
+  "final_hr": 0.11346765641569459,
+  "final_ndcg": 0.04724876781439712,
+  "total_downlink_mb": 0.0048,
+  "total_uplink_mb": 0.6416,
+  "total_communication_mb": 0.6466,
+  "sample_recommendations_user_0": [
+    519,
+    1007,
+    629,
+    579,
+    454,
+    863,
+    450,
+    1553,
+    613,
+    1611
+  ],
+  "round_logs": [
+    {
+      "round": 1,
+      "loss": 0.6931461334228516,
+      "hr": 0.1071049840933192,
+      "ndcg": 0.048434908247625114,
+      "downlink_mb": 0.0024,
+      "uplink_mb": 0.3208,
+      "total_mb": 0.3233
+    },
+    {
+      "round": 2,
+      "loss": 0.6931650459766387,
+      "hr": 0.11346765641569459,
+      "ndcg": 0.04724876781439712,
+      "downlink_mb": 0.0024,
+      "uplink_mb": 0.3208,
+      "total_mb": 0.3233
+    }
+  ]
+}

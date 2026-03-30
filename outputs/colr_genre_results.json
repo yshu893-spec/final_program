@@ -1,0 +1,126 @@
+{
+  "method": "colr_genre",
+  "config": {
+    "data_root": "data/ml-100k",
+    "embedding_dim": 32,
+    "rank": 8,
+    "rounds": 10,
+    "clients_per_round": 50,
+    "local_epochs": 2,
+    "lr": 0.01,
+    "top_k": 10,
+    "num_eval_negatives": 99,
+    "seed": 2026,
+    "output_dir": "outputs",
+    "methods": null
+  },
+  "final_hr": 0.2163308589607635,
+  "final_ndcg": 0.09996352218881642,
+  "total_downlink_mb": 0.48800000000000004,
+  "total_uplink_mb": 28.873,
+  "total_communication_mb": 29.362,
+  "sample_recommendations_user_0": [
+    398,
+    565,
+    401,
+    654,
+    567,
+    384,
+    450,
+    762,
+    287,
+    738
+  ],
+  "round_logs": [
+    {
+      "round": 1,
+      "loss": 0.6927204179763794,
+      "hr": 0.10604453870625663,
+      "ndcg": 0.04927987304767326,
+      "downlink_mb": 0.0488,
+      "uplink_mb": 2.8873,
+      "total_mb": 2.9362
+    },
+    {
+      "round": 2,
+      "loss": 0.6925988453626633,
+      "hr": 0.10180275715800637,
+      "ndcg": 0.04754706790954294,
+      "downlink_mb": 0.0488,
+      "uplink_mb": 2.8873,
+      "total_mb": 2.9362
+    },
+    {
+      "round": 3,
+      "loss": 0.6924745851755142,
+      "hr": 0.11240721102863202,
+      "ndcg": 0.050242852631016695,
+      "downlink_mb": 0.0488,
+      "uplink_mb": 2.8873,
+      "total_mb": 2.9362
+    },
+    {
+      "round": 4,
+      "loss": 0.6922372502088546,
+      "hr": 0.10604453870625663,
+      "ndcg": 0.0482529095656358,
+      "downlink_mb": 0.0488,
+      "uplink_mb": 2.8873,
+      "total_mb": 2.9362
+    },
+    {
+      "round": 5,
+      "loss": 0.6922855687141418,
+      "hr": 0.11983032873807,
+      "ndcg": 0.05761339859002682,
+      "downlink_mb": 0.0488,
+      "uplink_mb": 2.8873,
+      "total_mb": 2.9362
+    },
+    {
+      "round": 6,
+      "loss": 0.691972354054451,
+      "hr": 0.13997879109225875,
+      "ndcg": 0.06735811612939936,
+      "downlink_mb": 0.0488,
+      "uplink_mb": 2.8873,
+      "total_mb": 2.9362
+    },
+    {
+      "round": 7,
+      "loss": 0.6917284810543061,
+      "hr": 0.15270413573700956,
+      "ndcg": 0.0730001002136599,
+      "downlink_mb": 0.0488,
+      "uplink_mb": 2.8873,
+      "total_mb": 2.9362
+    },
+    {
+      "round": 8,
+      "loss": 0.6914025008678436,
+      "hr": 0.1664899257688229,
+      "ndcg": 0.08089549606408017,
+      "downlink_mb": 0.0488,
+      "uplink_mb": 2.8873,
+      "total_mb": 2.9362
+    },
+    {
+      "round": 9,
+      "loss": 0.690768136382103,
+      "hr": 0.18769883351007424,
+      "ndcg": 0.0886211266875281,
+      "downlink_mb": 0.0488,
+      "uplink_mb": 2.8873,
+      "total_mb": 2.9362
+    },
+    {
+      "round": 10,
+      "loss": 0.6907067745923996,
+      "hr": 0.2163308589607635,
+      "ndcg": 0.09996352218881642,
+      "downlink_mb": 0.0488,
+      "uplink_mb": 2.8873,
+      "total_mb": 2.9362
+    }
+  ]
+}
